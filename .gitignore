@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/
+
+# Firebase
+.firebase/
+firebase-debug.log
+firebase-debug.*.log
+
+# Google Cloud
+.gcloud/
+
+# Executables
+*.exe
+
+# Local files
+*.txt
+!requirements.txt
+
+# Data files (large Excel files - but keeping the main data file)
+# *.xlsx
+# *.xls
+# *.csv
+
+# Deployment scripts (optional - keep for reference)
+# *.ps1
